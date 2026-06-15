@@ -1,0 +1,12 @@
+name: TestMIN
+version: '${version}'
+
+main: org.Froseex.testMIN.TestMIN
+api-version: '1.21'
+load: POSTWORLD
+commands:
+  healall:
+    description: hell all
+  kit:
+    description: kits
+
